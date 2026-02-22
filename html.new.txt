@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"></div>🛒amazon</div>
+            <input type="text" placeholder="search">
+            <div class="nav links">
+                <a href="">product</a>
+                <a href="">about</a>
+                <a href="form.html>">contact</a>
+                </div>
+<div class="logo">🛒</div>
+   </nav>
+</header>
+<div class="container">
+<div class="products">
+    <img src="shivu.webp" width="200px" height="180px" alt="no image found">
+    <center><p></p>nuts are good for health </p>$99/-</center>
+    <center> <button>add to cart</button></center>
+
+    </div>
+    <div class="products">
+        <img src="nutssssss.avif" width="200px" height="180px" alt="no image found">
+        <center><p></p>nuts are good for health </p>$99/-</center>
+        <center> <button>add to cart</button></center>
+         </div>
+       
+
+        
+            <div class="products">
+        <img src="nuts3.webp" width="200px" height="180px" alt="no image found">
+        <center><p></p>nuts are good for health </p>$99/-</center>
+        <center> <button>add to cart</button></center>
+         </div>
+
+         <div class="products">
+            <img src="OIP.webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+
+
+
+          
+         <div class="products">
+            <img src="OIP (1).webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+          
+          <div class="products">
+            <img src="Types-of-Nuts.jpg" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+          
+
+     
+          <div class="products">
+            <img src="OIP (3).webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+          
+
+          <div class="products">
+            <img src="OIP (4).webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+          
+
+          <div class="products">
+            <img src="24570BD9-4DE5-4EFF-9388-340665C49EB4.jpg" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+          
+          <div class="products">
+            <img src="OPAC (1).jpg  " width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+          
+          <div class="products">
+            <img src="th.webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+          <div class="products">
+            <img src="OIP (5).webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+
+          <div class="products">
+            <img src="download.webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+          <div class="products">
+            <img src="best-nuts-for-health.jpg" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+          <div class="products">
+            <img src="OIP (6).webp" width="200px" height="180px" alt="no image found">
+            <center><p></p>nuts are good for health </p>$99/-</center>
+            <center> <button>add to cart</button></center>
+        </div>
+
+    
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature's Basket - Premium Dry Fruits</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f8f5f0;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:#6b4226;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    color:#fff;
+    font-size:24px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#f4d03f;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1604908176997-431f0f6e5c2d") no-repeat center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:48px;
+    background:rgba(0,0,0,0.5);
+    padding:20px;
+    border-radius:10px;
+}
+
+/* Products Section */
+.products{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.products h2{
+    margin-bottom:40px;
+    font-size:32px;
+    color:#6b4226;
+}
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    color:#6b4226;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.btn{
+    display:inline-block;
+    margin:15px;
+    padding:10px 20px;
+    background:#6b4226;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#a0522d;
+}
+
+/* About Section */
+.about{
+    padding:60px 8%;
+    background:#fff3e6;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:20px;
+    color:#6b4226;
+}
+
+/* Contact Section */
+.contact{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+    color:#6b4226;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,
+.contact textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    padding:10px;
+    background:#6b4226;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background:#a0522d;
+}
+
+/* Footer */
+footer{
+    background:#6b4226;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>Nature's Basket</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h2>Premium Quality Dry Fruits</h2>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+    <h2>Our Products</h2>
+    <div class="product-container">
+        
+        <div class="card">
+            <img src="shivu.webp" alt="Almonds">
+            <h3>Almonds</h3>
+            <p>Rich in nutrients and perfect for daily health.</p>
+            <a href="#" class="btn">Added</a>
+        </div>
+
+        <div class="card">
+            <img src="nutssssss.avif" alt="Cashews">
+            <h3>Cashews</h3>
+            <p>Crunchy and delicious premium quality cashews.</p>
+            <a href="#" class="btn">Added</a>
+        </div>
+
+        <div class="card">
+            <img src="nuts3.webp" alt="Pistachios">
+            <h3>Pistachios</h3>
+            <p>Fresh and salted pistachios for snacks.</p>
+            <a href="" class="btn">Added</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We provide high-quality organic dry fruits sourced directly from trusted farms. 
+    Our mission is to deliver freshness and nutrition in every bite.</p>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Nature's Basket | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
